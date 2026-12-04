@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Luma Lines – Glowing Color Connect Puzzle | Double Dot Technologies</title>
-<meta name="description" content="Luma Lines is a glowing color-connect puzzle game for Android. Link the colors, fill every square. 1,200+ levels, One Stroke mode, daily puzzles and The Impossible level.">
+<title>Double Dot Studio – Glowing puzzle games | Luma Lines</title>
+<meta name="description" content="Double Dot Studio makes calm, glowing puzzle games for Android. Our game Luma Lines is a glowing color-connect puzzle game for Android. Link the colors, fill every square. 1,200+ levels, One Stroke mode, daily puzzles and The Impossible level.">
 <meta property="og:title" content="Luma Lines – Link the colors. Fill every square.">
 <meta property="og:description" content="A glowing color-connect puzzle for Android with 1,200+ levels and The Impossible level.">
 <meta property="og:image" content="https://doubledotstudioz.github.io/img/feature.jpg">
@@ -27,7 +27,9 @@ a{color:inherit}
 /* nav */
 nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:rgba(7,6,26,.6);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:14px;height:66px}
-nav img{width:38px;height:38px;border-radius:10px;box-shadow:0 0 18px rgba(168,85,247,.6)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+nav .ddm{height:34px;width:auto;filter:drop-shadow(0 0 10px rgba(124,58,237,.6))}
+nav b span{background:linear-gradient(90deg,#8b5cf6,#f04f5a);-webkit-background-clip:text;background-clip:text;color:transparent}
 nav b{font-weight:900;font-size:19px;letter-spacing:.2px}
 nav .links{margin-left:auto;display:flex;gap:22px;font-weight:700;font-size:14.5px}
 nav .links a{text-decoration:none;color:var(--mut)}nav .links a:hover{color:#fff}
@@ -97,18 +99,39 @@ h2{font-size:clamp(32px,4.4vw,52px);font-weight:900;font-style:italic;text-trans
 footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--mut);font-size:14px}
 footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:space-between}
 footer a{color:#d8d4ff;text-decoration:none;margin-left:18px}footer a:hover{color:#fff}
+
+.games{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}
+@media(max-width:800px){.games{grid-template-columns:1fr}}
+.game{display:flex;gap:22px;align-items:center;padding:26px;border-radius:26px;background:linear-gradient(135deg,rgba(124,58,237,.22),rgba(34,211,238,.08));border:1px solid rgba(167,139,250,.35);text-decoration:none;transition:transform .2s;box-shadow:0 0 50px rgba(124,58,237,.18)}
+.game:hover{transform:translateY(-4px)}
+.game img{width:110px;height:110px;border-radius:26px;box-shadow:0 0 30px rgba(168,85,247,.6);flex:none}
+.game h3{font-size:26px;font-weight:900;font-style:italic;margin:4px 0}.game p{color:#cfcaf5;font-size:15px}
+.live{font-size:12px;font-weight:900;letter-spacing:.8px;color:#2EE6A6;text-transform:uppercase}
+.more{display:inline-block;margin-top:10px;font-weight:900;color:#2EE6A6}
+.soon{background:var(--card);border:1px dashed rgba(255,255,255,.2);box-shadow:none}
+.qm{width:110px;height:110px;border-radius:26px;flex:none;display:flex;align-items:center;justify-content:center;font-size:54px;font-weight:900;color:#fff;background:linear-gradient(135deg,#7c3aed,#f04f5a);opacity:.85;box-shadow:0 0 30px rgba(240,79,90,.4)}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center;padding:50px;border-radius:34px;background:var(--card);border:1px solid var(--line)}
+@media(max-width:860px){.about{grid-template-columns:1fr;padding:30px;text-align:center}.about h2{text-align:center!important}}
+.aboutlogo{text-align:center}.aboutlogo img{width:min(260px,70%);filter:drop-shadow(0 0 30px rgba(124,58,237,.55)) drop-shadow(0 0 30px rgba(240,79,90,.35));animation:bob 5s ease-in-out infinite}
+.aname{margin-top:22px;font-weight:500;letter-spacing:.42em;font-size:22px;color:#e6e2ff}.aname small{display:block;font-size:13px;letter-spacing:.9em;color:var(--mut);margin-top:8px}
+.about p{color:#cfcaf5;font-size:17px;margin:18px 0 22px}
+.vals{display:grid;grid-template-columns:1fr 1fr;gap:12px;text-align:left}
+@media(max-width:560px){.vals{grid-template-columns:1fr}}
+.vals div{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.vals b{display:block;font-size:15px}.vals span{color:var(--mut);font-size:13.5px}
+.contact{text-align:center;padding:50px 24px;border-radius:34px;background:radial-gradient(80% 120% at 50% 0%,rgba(46,230,166,.18),transparent 70%),var(--card);border:1px solid rgba(46,230,166,.3)}
 .reveal{opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s}
 .reveal.on{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.ln{stroke-dashoffset:0}.reveal{opacity:1;transform:none}}
 </style></head>
 <body>
 <div class="glow"></div><div class="grid"></div>
-<nav><div class="wrap"><img src="img/icon.png" alt="Luma Lines icon"><b>Luma Lines</b>
-<div class="links"><a href="#features">Features</a><a href="#impossible">The Impossible</a><a href="#screens">Screenshots</a><a href="privacy-policy.html">Privacy</a><a class="cta" href="https://play.google.com/store/apps/details?id=com.ddgames.glowwithflow">Get the game</a></div></div></nav>
+<nav><div class="wrap"><a class="brand" href="#top"><img class="ddm" src="img/dd-mark.png" alt="Double Dot Studio logo"><b>Double Dot <span>Studio</span></b></a>
+<div class="links"><a href="#games">Games</a><a href="#about">About</a><a href="#privacy">Privacy</a><a href="#contact">Contact</a><a class="cta" href="https://play.google.com/store/apps/details?id=com.ddgames.glowwithflow">Play Luma Lines</a></div></div></nav>
 
-<header class="hero"><div class="wrap">
+<header class="hero" id="top"><div class="wrap">
 <div>
- <span class="tag">✨ Glowing color-connect puzzle for Android</span>
+ <span class="tag">✨ Featured game from Double Dot Studio</span>
  <h1><span class="rainbow">Luma</span><span class="l2" style="color:#FACC15">Lines</span></h1>
  <p class="lead">Link the colors. Fill every square. A calm, glowing puzzle that starts easy and grows into a real brain workout – with a level so hard we called it <b style="color:#ff6b81">The Impossible</b>.</p>
  <div class="btns"><a class="btn play" href="https://play.google.com/store/apps/details?id=com.ddgames.glowwithflow">▶&nbsp; Get it on Google Play</a><a class="btn ghost" href="#screens">See it in action</a></div>
@@ -116,6 +139,14 @@ footer a{color:#d8d4ff;text-decoration:none;margin-left:18px}footer a:hover{colo
 </div>
 <div class="boardwrap"><svg class="heroboard" viewBox="-2 -2 104 104" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><filter id="glw" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect x="-2" y="-2" width="104" height="104" rx="7" fill="#100c33" stroke="rgba(255,255,255,.14)" stroke-width=".5"/><path d="M14.29 0V100M0 14.29H100" stroke="rgba(255,255,255,.06)" stroke-width=".3"/><path d="M28.57 0V100M0 28.57H100" stroke="rgba(255,255,255,.06)" stroke-width=".3"/><path d="M42.86 0V100M0 42.86H100" stroke="rgba(255,255,255,.06)" stroke-width=".3"/><path d="M57.14 0V100M0 57.14H100" stroke="rgba(255,255,255,.06)" stroke-width=".3"/><path d="M71.43 0V100M0 71.43H100" stroke="rgba(255,255,255,.06)" stroke-width=".3"/><path d="M85.71 0V100M0 85.71H100" stroke="rgba(255,255,255,.06)" stroke-width=".3"/><polyline class="ln" style="--d:0.00s;--t:7s" pathLength="1" points="21.43,21.43 35.71,21.43 50.00,21.43 64.29,21.43 78.57,21.43 92.86,21.43 92.86,35.71" fill="none" stroke="#FF3B6B" stroke-width="5.14" stroke-linecap="round" stroke-linejoin="round" filter="url(#glw)"/><circle cx="21.43" cy="21.43" r="4.57" fill="#FF3B6B" filter="url(#glw)"/><circle cx="92.86" cy="35.71" r="4.57" fill="#FF3B6B" filter="url(#glw)"/><polyline class="ln" style="--d:0.55s;--t:7s" pathLength="1" points="64.29,35.71 78.57,35.71 78.57,50.00 78.57,64.29 64.29,64.29 50.00,64.29" fill="none" stroke="#22D3EE" stroke-width="5.14" stroke-linecap="round" stroke-linejoin="round" filter="url(#glw)"/><circle cx="64.29" cy="35.71" r="4.57" fill="#22D3EE" filter="url(#glw)"/><circle cx="50.00" cy="64.29" r="4.57" fill="#22D3EE" filter="url(#glw)"/><polyline class="ln" style="--d:1.10s;--t:7s" pathLength="1" points="64.29,50.00 50.00,50.00 50.00,35.71 35.71,35.71 21.43,35.71 7.14,35.71 7.14,21.43 7.14,7.14 21.43,7.14 35.71,7.14 50.00,7.14 64.29,7.14 78.57,7.14 92.86,7.14" fill="none" stroke="#A3E635" stroke-width="5.14" stroke-linecap="round" stroke-linejoin="round" filter="url(#glw)"/><circle cx="64.29" cy="50.00" r="4.57" fill="#A3E635" filter="url(#glw)"/><circle cx="92.86" cy="7.14" r="4.57" fill="#A3E635" filter="url(#glw)"/><polyline class="ln" style="--d:1.65s;--t:7s" pathLength="1" points="92.86,50.00 92.86,64.29 92.86,78.57 92.86,92.86" fill="none" stroke="#FACC15" stroke-width="5.14" stroke-linecap="round" stroke-linejoin="round" filter="url(#glw)"/><circle cx="92.86" cy="50.00" r="4.57" fill="#FACC15" filter="url(#glw)"/><circle cx="92.86" cy="92.86" r="4.57" fill="#FACC15" filter="url(#glw)"/><polyline class="ln" style="--d:2.20s;--t:7s" pathLength="1" points="7.14,92.86 21.43,92.86 21.43,78.57 21.43,64.29" fill="none" stroke="#A855F7" stroke-width="5.14" stroke-linecap="round" stroke-linejoin="round" filter="url(#glw)"/><circle cx="7.14" cy="92.86" r="4.57" fill="#A855F7" filter="url(#glw)"/><circle cx="21.43" cy="64.29" r="4.57" fill="#A855F7" filter="url(#glw)"/><polyline class="ln" style="--d:2.75s;--t:7s" pathLength="1" points="64.29,92.86 50.00,92.86 35.71,92.86 35.71,78.57 35.71,64.29 35.71,50.00 21.43,50.00 7.14,50.00 7.14,64.29 7.14,78.57" fill="none" stroke="#FB923C" stroke-width="5.14" stroke-linecap="round" stroke-linejoin="round" filter="url(#glw)"/><circle cx="64.29" cy="92.86" r="4.57" fill="#FB923C" filter="url(#glw)"/><circle cx="7.14" cy="78.57" r="4.57" fill="#FB923C" filter="url(#glw)"/><polyline class="ln" style="--d:3.30s;--t:7s" pathLength="1" points="78.57,92.86 78.57,78.57 64.29,78.57 50.00,78.57" fill="none" stroke="#F472B6" stroke-width="5.14" stroke-linecap="round" stroke-linejoin="round" filter="url(#glw)"/><circle cx="78.57" cy="92.86" r="4.57" fill="#F472B6" filter="url(#glw)"/><circle cx="50.00" cy="78.57" r="4.57" fill="#F472B6" filter="url(#glw)"/></svg><div class="float" style="left:-24px;top:8%">💎</div><div class="float" style="right:-18px;bottom:10%;animation-delay:1.2s">🎁</div><div class="float" style="right:4%;top:-26px;animation-delay:2s;font-size:38px">⭐</div></div>
 </div></header>
+
+<section id="games"><div class="wrap">
+<h2 class="reveal">Our <span class="rainbow">games</span></h2>
+<p class="sub reveal">Calm, glowing puzzles for Android – free to play, made with care.</p>
+<div class="games">
+ <a class="game reveal" href="#features"><img src="img/icon.png" alt="Luma Lines icon"><div><span class="live">● Available on Android</span><h3>Luma Lines</h3><p>Link the colors and fill every square. 1,200+ levels, One Stroke, daily puzzles and The Impossible.</p><span class="more">Discover Luma Lines →</span></div></a>
+ <div class="game soon reveal"><div class="qm">?</div><div><span class="live" style="color:#FACC15">● In the lab</span><h3>Next game</h3><p>Something new is glowing in our studio. Follow along – it's coming soon.</p></div></div>
+</div></div></section>
 
 <section id="features"><div class="wrap">
 <h2 class="reveal">Packed with <span class="rainbow">glow</span></h2>
@@ -150,6 +181,36 @@ footer a{color:#d8d4ff;text-decoration:none;margin-left:18px}footer a:hover{colo
  <div class="step reveal"><h3>Fill the board</h3><p>Cover every single square to solve the puzzle – perfectly for ★★★.</p></div>
 </div></div></section>
 
+<section id="about"><div class="wrap"><div class="about reveal">
+ <div class="aboutlogo"><img src="img/dd-mark.png" alt="Double Dot Studio"><div class="aname">DOUBLE DOT<small>STUDIO</small></div></div>
+ <div><h2 style="text-align:left">About <span class="rainbow">us</span></h2>
+ <p>Double Dot Studio (Double Dot Technologies) is an independent game studio that makes bright, relaxing puzzle games for Android. Two dots, one idea: simple games that are easy to start, hard to put down, and fair to play.</p>
+ <div class="vals">
+  <div><b>🎮 Fair play</b><span>Every level can be played for free. Ads only at natural breaks – never in the middle of a puzzle.</span></div>
+  <div><b>🔒 Privacy first</b><span>We collect as little as possible and never sell your data.</span></div>
+  <div><b>📶 Works offline</b><span>Our puzzles run on your phone – no internet needed to play.</span></div>
+  <div><b>🌍 For everyone</b><span>Made for ages 13+, available in 10 languages.</span></div>
+ </div></div>
+</div></div></section>
+
+<section id="privacy"><div class="wrap">
+<h2 class="reveal">Your <span class="rainbow">privacy</span></h2>
+<p class="sub reveal">Short version below – the full policies are one click away.</p>
+<div class="feats">
+ <div class="f reveal" style="--c:#22D3EE"><div class="e">📱</div><h3>Saved on your phone</h3><p>Your progress, gems and settings stay on your device. Cloud save via Google Play Games is optional.</p></div>
+ <div class="f reveal" style="--c:#FACC15"><div class="e">📢</div><h3>Ads by Google AdMob</h3><p>Ads are shown with Google AdMob. Where required by law (EEA, UK, Switzerland), we ask for your consent first – and you can change your choice any time in the game.</p></div>
+ <div class="f reveal" style="--c:#A855F7"><div class="e">🚫</div><h3>We never sell data</h3><p>No accounts needed, no data sold. You can ask us to delete anything we hold by email.</p></div>
+ <div class="f reveal" style="--c:#10B981"><div class="e">🌐</div><h3>This website</h3><p>This site has no ads, no cookies and no tracking. It is hosted on GitHub Pages, which may keep standard server logs.</p></div>
+</div>
+<div class="btns reveal" style="justify-content:center;margin-top:30px"><a class="btn ghost" href="privacy-policy.html">📄 Luma Lines privacy policy</a><a class="btn ghost" href="mailto:doubledotstudioz@gmail.com?subject=Privacy%20request">✉️ Privacy request</a></div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="contact reveal">
+ <h2>Say <span class="rainbow">hello</span></h2>
+ <p class="sub" style="margin-bottom:26px">Found a bug, stuck on a level, or have an idea? We read every message.</p>
+ <a class="btn play" href="mailto:doubledotstudioz@gmail.com">✉️&nbsp; doubledotstudioz@gmail.com</a>
+</div></div></section>
+
 <section class="final"><div class="wrap">
 <img src="img/icon.png" alt="Luma Lines">
 <h2 class="reveal">Ready to <span class="rainbow">glow</span>?</h2>
@@ -157,8 +218,8 @@ footer a{color:#d8d4ff;text-decoration:none;margin-left:18px}footer a:hover{colo
 <a class="btn play reveal" href="https://play.google.com/store/apps/details?id=com.ddgames.glowwithflow">▶&nbsp; Get it on Google Play</a>
 </div></section>
 
-<footer><div class="wrap"><div>© 2026 Double Dot Technologies · Luma Lines</div>
-<div><a href="privacy-policy.html">Privacy policy</a><a href="mailto:doubledotstudioz@gmail.com">Contact</a><a href="https://play.google.com/store/apps/details?id=com.ddgames.glowwithflow">Google Play</a></div></div></footer>
+<footer><div class="wrap"><div style="display:flex;align-items:center;gap:12px"><img src="img/dd-mark.png" alt="" style="height:26px">© 2026 Double Dot Studio (Double Dot Technologies)</div>
+<div><a href="#about">About</a><a href="privacy-policy.html">Privacy policy</a><a href="mailto:doubledotstudioz@gmail.com">Contact</a><a href="https://play.google.com/store/apps/details?id=com.ddgames.glowwithflow">Google Play</a></div></div></footer>
 <script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
