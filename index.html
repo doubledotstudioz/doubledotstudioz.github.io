@@ -140,6 +140,19 @@ footer a{color:#d8d4ff;text-decoration:none;margin-left:18px}footer a:hover{colo
 .vals div{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
 .vals b{display:block;font-size:15px}.vals span{color:var(--mut);font-size:13.5px}
 .contact{text-align:center;padding:50px 24px;border-radius:34px;background:radial-gradient(80% 120% at 50% 0%,rgba(46,230,166,.18),transparent 70%),var(--card);border:1px solid rgba(46,230,166,.3)}
+.gcards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+@media(max-width:900px){.gcards{grid-template-columns:1fr}}
+.gcard{display:flex;gap:18px;align-items:flex-start;padding:22px;border-radius:24px;background:var(--card);border:1px solid var(--line);position:relative;overflow:hidden;transition:transform .2s,border-color .2s}
+.gcard:hover{transform:translateY(-4px);border-color:var(--c)}
+.gcard::before{content:"";position:absolute;right:-60px;bottom:-80px;width:200px;height:200px;border-radius:50%;background:var(--c);opacity:.16;filter:blur(50px)}
+.gcard img{width:84px;height:84px;border-radius:20px;flex:none;box-shadow:0 10px 26px rgba(0,0,0,.4)}
+.gbody{position:relative}
+.gtag{font-size:11.5px;font-weight:900;letter-spacing:.8px;text-transform:uppercase;color:var(--c)}
+.gcard h3{font-size:21px;font-weight:900;font-style:italic;margin:2px 0 6px}
+.gcard p{color:#cfcaf5;font-size:14.5px}
+.glinks{display:flex;gap:14px;margin-top:12px;font-weight:900;font-size:14px}
+.glinks a{text-decoration:none;color:#2EE6A6}.glinks a+a{color:var(--mut)}.glinks a:hover{color:#fff}
+.games{grid-template-columns:1fr!important}
 .reveal{opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s}
 .reveal.on{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.ln{stroke-dashoffset:0}.reveal{opacity:1;transform:none}}
@@ -172,11 +185,18 @@ footer a{color:#d8d4ff;text-decoration:none;margin-left:18px}footer a:hover{colo
 
 <section id="games"><div class="wrap">
 <h2 class="reveal">Our <span class="rainbow">games</span></h2>
-<p class="sub reveal">Calm, glowing puzzles for Android – free to play, made with care.</p>
+<p class="sub reveal">Puzzles, mazes, platformers and party games for Android – free to play, made with care.</p>
 <div class="games">
- <a class="game reveal" href="#features"><img src="img/icon.png" alt="Luma Lines icon"><div><span class="live">● Available on Android</span><h3>Luma Lines</h3><p>Link the colors and fill every square. 1,200+ levels, One Stroke, daily puzzles and The Impossible.</p><span class="more">Discover Luma Lines →</span></div></a>
- <div class="game soon reveal"><div class="qm">?</div><div><span class="live" style="color:#FACC15">● In the lab</span><h3>Next game</h3><p>Something new is glowing in our studio. Follow along – it's coming soon.</p></div></div>
-</div></div></section>
+ <a class="game reveal" href="#features"><img src="img/icon.png" alt="Luma Lines icon"><div><span class="live">● Featured · Puzzle</span><h3>Luma Lines</h3><p>Link the colors and fill every square. 1,200+ levels, One Stroke, daily puzzles and The Impossible.</p><span class="more">Discover Luma Lines →</span></div></a>
+</div>
+<div class="gcards">
+ <div class="gcard reveal" style="--c:#3B82F6"><img src="img/glide-maze.png" alt="Glide Maze icon"><div class="gbody"><span class="gtag">Maze · Puzzle</span><h3>Glide Maze</h3><p>Steer with the joystick or tilt your phone to roll the ball through glowing mazes. Three modes, up to 3 stars per level.</p>
+  <div class="glinks"><a href="https://play.google.com/store/apps/details?id=com.doubledot.glidemaze" target="_blank" rel="noopener">▶ Google Play</a><a href="privacy/glide-maze.html">Privacy</a></div></div></div>
+ <div class="gcard reveal" style="--c:#2EE6A6"><img src="img/trust-the-floor.png" alt="Trust The Floor icon"><div class="gbody"><span class="gtag">Platformer · Arcade</span><h3>Trust The Floor</h3><p>A calm, fair platformer. Run, jump, reach the door. Nothing can go wrong. Right?</p>
+  <div class="glinks"><a href="https://play.google.com/store/apps/details?id=com.doubledot.trustthefloor" target="_blank" rel="noopener">▶ Google Play</a><a href="privacy/trust-the-floor.html">Privacy</a></div></div></div>
+ <div class="gcard reveal" style="--c:#22D3EE"><img src="img/fill-or-spill.png" alt="Fill or Spill icon"><div class="gbody"><span class="gtag">Party · Casual</span><h3>Fill or Spill</h3><p>Pour, hold your breath, don't spill! A tense party game for friends and bots.</p>
+  <div class="glinks"><a href="https://play.google.com/store/apps/details?id=com.doubledot.fillorspill" target="_blank" rel="noopener">▶ Google Play</a><a href="privacy/fill-or-spill.html">Privacy</a></div></div></div>
+</div></div></div></section>
 
 <section id="features"><div class="wrap">
 <h2 class="reveal">Packed with <span class="rainbow">glow</span></h2>
