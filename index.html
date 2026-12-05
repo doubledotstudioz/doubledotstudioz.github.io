@@ -31,9 +31,29 @@ nav .wrap{display:flex;align-items:center;gap:14px;height:66px}
 nav .ddm{height:34px;width:auto;filter:drop-shadow(0 0 10px rgba(124,58,237,.6))}
 nav b span{background:linear-gradient(90deg,#8b5cf6,#f04f5a);-webkit-background-clip:text;background-clip:text;color:transparent}
 nav b{font-weight:900;font-size:19px;letter-spacing:.2px}
-nav .links{margin-left:auto;display:flex;gap:22px;font-weight:700;font-size:14.5px}
+nav .links{margin-left:auto;display:flex;gap:22px;font-weight:700;font-size:14.5px;align-items:center}
+/* Privacy dropdown */
+.dd{position:relative}
+.dd>button{background:none;border:0;font:inherit;color:var(--mut);cursor:pointer;display:flex;align-items:center;gap:6px;padding:8px 0}
+.dd>button:hover,.dd.open>button{color:#fff}
+.dd>button .car{font-size:10px;transition:transform .2s}
+.dd.open>button .car{transform:rotate(180deg)}
+.ddmenu{position:absolute;right:-10px;top:calc(100% + 10px);min-width:260px;padding:8px;border-radius:16px;background:rgba(18,14,50,.97);border:1px solid rgba(255,255,255,.12);box-shadow:0 20px 50px rgba(0,0,0,.55),0 0 40px rgba(124,58,237,.25);backdrop-filter:blur(14px);opacity:0;visibility:hidden;transform:translateY(-6px);transition:.18s;z-index:20}
+.dd.open .ddmenu{opacity:1;visibility:visible;transform:none}
+@media(hover:hover){.dd:hover .ddmenu{opacity:1;visibility:visible;transform:none}.dd:hover>button{color:#fff}}
+.ddmenu::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
+.ddhead{font-size:11px;letter-spacing:1.2px;color:var(--mut);text-transform:uppercase;padding:8px 12px 6px}
+.ddmenu a{display:flex!important;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;color:#e6e2ff!important;text-decoration:none;font-size:14.5px}
+.ddmenu a:hover{background:rgba(255,255,255,.07)}
+.ddmenu a img{width:30px;height:30px;border-radius:8px}
+.ddmenu a .ph{width:30px;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.08);font-size:15px}
+.ddmenu a small{display:block;color:var(--mut);font-size:12px;font-weight:600}
+.ddmenu hr{border:0;border-top:1px solid var(--line);margin:6px 4px}
 nav .links a{text-decoration:none;color:var(--mut)}nav .links a:hover{color:#fff}
-@media(max-width:720px){nav .links a:not(.cta){display:none}}
+nav b,.cta{white-space:nowrap}
+@media(max-width:720px){nav .links>a:not(.cta){display:none}nav .links{gap:14px}.ddmenu{right:-62px}}
+@media(max-width:480px){nav .wrap{gap:10px;padding:0 14px}nav .ddm{height:26px}nav b{font-size:16px}.cta .lg{display:none}}
+@media(max-width:380px){nav .wrap{gap:8px;padding:0 10px}nav b{font-size:14.5px}nav .ddm{height:22px}nav .links{gap:10px}.cta{padding:8px 12px!important}}
 .rainbow{background:linear-gradient(90deg,#FF3B6B,#FB923C,#FACC15,#A3E635,#22D3EE,#A855F7,#FF3B6B);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite}
 @keyframes flow{to{background-position:200% 0}}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:16px;font-weight:900;text-decoration:none;font-size:16px;letter-spacing:.3px;transition:transform .15s}
@@ -127,7 +147,17 @@ footer a{color:#d8d4ff;text-decoration:none;margin-left:18px}footer a:hover{colo
 <body>
 <div class="glow"></div><div class="grid"></div>
 <nav><div class="wrap"><a class="brand" href="#top"><img class="ddm" src="img/dd-mark.png" alt="Double Dot Studio logo"><b>Double Dot <span>Studio</span></b></a>
-<div class="links"><a href="#games">Games</a><a href="#about">About</a><a href="#privacy">Privacy</a><a href="#contact">Contact</a><a class="cta" href="https://play.google.com/store/apps/details?id=com.ddgames.glowwithflow">Play Luma Lines</a></div></div></nav>
+<div class="links"><a href="#games">Games</a><a href="#about">About</a><div class="dd" id="ppdd"><button type="button" aria-haspopup="true" aria-expanded="false">Privacy <span class="car">▼</span></button>
+<div class="ddmenu" role="menu">
+ <div class="ddhead">Privacy policies</div>
+ <!-- ONE LINE PER GAME: add new games here -->
+ <a role="menuitem" href="privacy-policy.html"><img src="img/icon.png" alt=""><span>Luma Lines<small>Privacy policy</small></span></a>
+ <a role="menuitem" href="privacy/glide-maze.html"><img src="img/glide-maze.png" alt=""><span>Glide Maze<small>Privacy policy</small></span></a>
+ <a role="menuitem" href="privacy/trust-the-floor.html"><img src="img/trust-the-floor.png" alt=""><span>Trust The Floor<small>Privacy policy</small></span></a>
+ <a role="menuitem" href="privacy/fill-or-spill.html"><img src="img/fill-or-spill.png" alt=""><span>Fill or Spill<small>Privacy policy</small></span></a>
+ <hr>
+ <a role="menuitem" href="#privacy"><span class="ph">🔒</span><span>Our privacy promise<small>Short summary for all games</small></span></a>
+</div></div><a href="#contact">Contact</a><a class="cta" href="https://play.google.com/store/apps/details?id=com.ddgames.glowwithflow">Play<span class="lg"> Luma Lines</span></a></div></div></nav>
 
 <header class="hero" id="top"><div class="wrap">
 <div>
@@ -223,5 +253,10 @@ footer a{color:#d8d4ff;text-decoration:none;margin-left:18px}footer a:hover{colo
 <script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+// Privacy dropdown: tap/click to open, tap outside or Esc to close
+const dd=document.getElementById('ppdd'),db=dd.querySelector('button');
+db.addEventListener('click',e=>{e.stopPropagation();const o=dd.classList.toggle('open');db.setAttribute('aria-expanded',o)});
+document.addEventListener('click',()=>{dd.classList.remove('open');db.setAttribute('aria-expanded',false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){dd.classList.remove('open');db.setAttribute('aria-expanded',false)}});
 </script>
 </body></html>
