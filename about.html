@@ -1,227 +1,138 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us | Double Dot Technologies</title>
-  <meta name="description" content="Double Dot Technologies is an independent mobile app and game studio based in Mansehra, Pakistan, building simple, useful apps and relaxing games for Android.">
-  <link rel="canonical" href="https://doubledotstudioz.github.io/about.html">
-  <meta property="og:title" content="About Double Dot Technologies">
-  <meta property="og:description" content="Independent mobile app and game studio from Mansehra, Pakistan.">
-  <meta property="og:url" content="https://doubledotstudioz.github.io/about.html">
-  <meta property="og:type" content="website">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Double Dot Technologies",
-    "legalName": "DOUBLE DOT TECHNOLOGIES",
-    "duns": "311538234",
-    "url": "https://doubledotstudioz.github.io/",
-    "email": "doubledotstudioz@gmail.com",
-    "founder": { "@type": "Person", "name": "Rehmat Ullah Malik" },
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Mohalah Nazir Abad, Dab No. 1",
-      "addressLocality": "Mansehra",
-      "postalCode": "21300",
-      "addressCountry": "PK"
-    }
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About Us – Double Dot Studio (DOUBLE DOT TECHNOLOGIES)</title>
+<meta name="description" content="Double Dot Studio is the game brand of DOUBLE DOT TECHNOLOGIES, an independent mobile game studio from Mansehra, Pakistan, making calm, glowing puzzle and casual games for Android.">
+<link rel="canonical" href="https://doubledotstudioz.github.io/about.html">
+<meta name="theme-color" content="#0b0922">
+<link rel="icon" href="favicon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Double Dot Studio",
+  "legalName": "DOUBLE DOT TECHNOLOGIES",
+  "duns": "311538234",
+  "url": "https://doubledotstudioz.github.io/",
+  "logo": "https://doubledotstudioz.github.io/img/dd-mark.png",
+  "email": "doubledotstudioz@gmail.com",
+  "founder": { "@type": "Person", "name": "Rehmat Ullah Malik" },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Mohalah Nazir Abad, Dab No. 1",
+    "addressLocality": "Mansehra",
+    "postalCode": "21300",
+    "addressCountry": "PK"
   }
-  </script>
-  <style>
-    :root {
-      --bg: #f7f8fb;
-      --surface: #ffffff;
-      --text: #1b1f2a;
-      --muted: #5b6475;
-      --line: #e4e7ee;
-      --accent: #2f6bff;
-      --accent-2: #12b5a5;
-      --radius: 16px;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0f1218;
-        --surface: #171b24;
-        --text: #eef1f7;
-        --muted: #a3abbd;
-        --line: #262c39;
-        --accent: #6b95ff;
-        --accent-2: #3fd6c6;
-      }
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      font-size: 17px;
-    }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
-
-    /* Header */
-    header {
-      border-bottom: 1px solid var(--line);
-      background: var(--surface);
-      position: sticky; top: 0; z-index: 10;
-    }
-    .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--text); font-size: 18px; }
-    .brand:hover { text-decoration: none; }
-    .dots { display: inline-flex; gap: 5px; }
-    .dots span { width: 12px; height: 12px; border-radius: 50%; background: var(--accent); }
-    .dots span:last-child { background: var(--accent-2); }
-    nav ul { display: flex; gap: 22px; list-style: none; font-size: 15px; }
-    nav a { color: var(--muted); }
-    nav a.active { color: var(--text); font-weight: 600; }
-
-    /* Hero */
-    .hero { padding: 72px 0 48px; }
-    .eyebrow { color: var(--accent); font-weight: 600; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; }
-    h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.15; margin: 10px 0 18px; letter-spacing: -0.02em; }
-    .lead { color: var(--muted); font-size: 19px; max-width: 680px; }
-
-    /* Sections */
-    section { padding: 36px 0; }
-    h2 { font-size: 26px; margin-bottom: 14px; letter-spacing: -0.01em; }
-    p + p { margin-top: 12px; }
-    .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 18px; }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 22px;
-    }
-    .card h3 { font-size: 18px; margin-bottom: 6px; }
-    .card p { color: var(--muted); font-size: 16px; }
-    .tag {
-      display: inline-block; font-size: 12px; font-weight: 600;
-      padding: 3px 10px; border-radius: 999px; margin-bottom: 10px;
-      background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent);
-    }
-
-    /* Details table */
-    .details { width: 100%; border-collapse: collapse; margin-top: 8px; background: var(--surface);
-      border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
-    .details th, .details td { text-align: left; padding: 14px 20px; border-bottom: 1px solid var(--line); vertical-align: top; font-size: 16px; }
-    .details tr:last-child th, .details tr:last-child td { border-bottom: none; }
-    .details th { width: 34%; color: var(--muted); font-weight: 500; }
-
-    /* Footer */
-    footer { border-top: 1px solid var(--line); margin-top: 48px; padding: 28px 0; color: var(--muted); font-size: 14px; }
-    .foot { display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; }
-    .foot ul { display: flex; gap: 18px; list-style: none; }
-
-    @media (max-width: 600px) {
-      nav ul { gap: 14px; font-size: 14px; }
-      .details th { width: 40%; }
-      .details th, .details td { padding: 12px 14px; }
-    }
-  </style>
-</head>
+}
+</script>
+<style>
+:root{--bg:#07061a;--ink:#EDEBFF;--mut:#a29dd3;--card:rgba(255,255,255,.05);--line:rgba(255,255,255,.09)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:hidden;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+.glow{position:fixed;inset:-20vmax;z-index:-2;background:
+ radial-gradient(40vmax 40vmax at 15% 20%,rgba(124,58,237,.35),transparent 60%),
+ radial-gradient(35vmax 35vmax at 85% 15%,rgba(34,211,238,.22),transparent 60%),
+ radial-gradient(40vmax 40vmax at 70% 85%,rgba(255,59,107,.22),transparent 60%);
+ animation:drift 24s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(3vmax,-2vmax) rotate(6deg)}}
+.grid{position:fixed;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;-webkit-mask:radial-gradient(ellipse at 50% 30%,#000 30%,transparent 75%)}
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:rgba(7,6,26,.6);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:14px;height:66px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+nav .ddm{height:34px;width:auto;filter:drop-shadow(0 0 10px rgba(124,58,237,.6))}
+nav b{font-weight:900;font-size:19px;white-space:nowrap}
+nav b span{background:linear-gradient(90deg,#8b5cf6,#f04f5a);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav .links{margin-left:auto;display:flex;gap:22px;font-weight:700;font-size:14.5px}
+nav .links a{text-decoration:none;color:var(--mut)}nav .links a:hover,nav .links a.on{color:#fff}
+@media(max-width:560px){nav .links a.hide{display:none}nav b{font-size:16px}nav .ddm{height:26px}}
+.rainbow{background:linear-gradient(90deg,#FF3B6B,#FB923C,#FACC15,#A3E635,#22D3EE,#A855F7,#FF3B6B);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite}
+@keyframes flow{to{background-position:200% 0}}
+.hero{padding:70px 0 30px;text-align:center}
+.hero img{width:min(200px,50%);filter:drop-shadow(0 0 30px rgba(124,58,237,.55)) drop-shadow(0 0 30px rgba(240,79,90,.35))}
+h1{font-size:clamp(40px,6.5vw,72px);line-height:1;font-weight:900;font-style:italic;text-transform:uppercase;letter-spacing:-1.5px;margin-top:20px}
+.lead{font-size:clamp(17px,2vw,20px);color:#cfcaf5;margin:20px auto 0;max-width:680px}
+section{padding:40px 0}
+h2{font-size:clamp(26px,3.6vw,38px);font-weight:900;font-style:italic;text-transform:uppercase;letter-spacing:-.5px;margin-bottom:16px}
+p{color:#cfcaf5;font-size:17px}p+p{margin-top:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:30px}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:8px}
+.g{display:flex;gap:14px;align-items:center;padding:16px;border-radius:20px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:transform .2s}
+.g:hover{transform:translateY(-3px)}
+.g img{width:60px;height:60px;border-radius:16px;flex:none}
+.g b{display:block;font-size:17px}.g span{color:var(--mut);font-size:13.5px}
+.vals{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.vals div{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:18px;padding:18px}
+.vals b{display:block;font-size:16px;margin-bottom:4px}.vals span{color:var(--mut);font-size:14.5px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:14px 4px;border-bottom:1px solid var(--line);vertical-align:top;font-size:16px}
+tr:last-child th,tr:last-child td{border-bottom:0}
+th{width:36%;color:var(--mut);font-weight:600}
+td a{color:#2EE6A6;text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:16px;font-weight:900;text-decoration:none;font-size:16px;background:linear-gradient(180deg,#3ff0b3,#18c58d);color:#052e20;box-shadow:0 6px 0 #0e8c64,0 0 40px rgba(46,230,166,.45);margin-top:22px}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 0 46px;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+footer a{color:#d8d4ff;text-decoration:none;margin-left:18px}footer a:hover{color:#fff}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head>
 <body>
+<div class="glow"></div><div class="grid"></div>
 
-  <header>
-    <div class="wrap nav">
-      <a class="brand" href="index.html" aria-label="Double Dot Technologies home">
-        <span class="dots" aria-hidden="true"><span></span><span></span></span>
-        Double Dot Technologies
-      </a>
-      <nav aria-label="Main">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html" class="active" aria-current="page">About</a></li>
-          <li><a href="privacy-policy.html">Privacy</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+<nav><div class="wrap"><a class="brand" href="index.html"><img class="ddm" src="img/dd-mark.png" alt="Double Dot Studio logo"><b>Double Dot <span>Studio</span></b></a>
+<div class="links"><a class="hide" href="index.html#games">Games</a><a class="on" href="about.html" aria-current="page">About</a><a href="privacy-policy.html">Privacy</a><a href="#contact">Contact</a></div></div></nav>
 
-  <main class="wrap">
+<header class="hero"><div class="wrap">
+ <img src="img/dd-mark.png" alt="Double Dot Studio">
+ <h1>About <span class="rainbow">us</span></h1>
+ <p class="lead">Double Dot Studio is the game brand of <b>DOUBLE DOT TECHNOLOGIES</b>, an independent mobile game studio based in Mansehra, Pakistan. We make bright, relaxing puzzle and casual games for Android.</p>
+</div></header>
 
-    <div class="hero">
-      <p class="eyebrow">About us</p>
-      <h1>Simple, useful apps and calm, clever games.</h1>
-      <p class="lead">Double Dot Technologies is an independent mobile app and game studio based in Mansehra, Pakistan. We design and publish Android apps that solve everyday problems and games that are easy to pick up and satisfying to master.</p>
-    </div>
+<main class="wrap">
 
-    <section>
-      <h2>Who we are</h2>
-      <p>Double Dot Technologies was founded by <strong>Rehmat Ullah Malik</strong> with one goal: to build mobile products that people actually keep on their phones. We focus on clean design, fast performance on every kind of device, including affordable phones, and respect for our users' time and privacy.</p>
-      <p>We publish our apps on Google Play under the developer name <strong>Double Dot Technologies</strong>.</p>
-    </section>
+<section><div class="card">
+ <h2>Who we <span class="rainbow">are</span></h2>
+ <p>DOUBLE DOT TECHNOLOGIES was founded by <b>Rehmat Ullah Malik</b>. Two dots, one idea: simple games that are easy to start, hard to put down, and fair to play.</p>
+ <p>We design, build and publish our games ourselves, and release them on Google Play under the developer name <b>Double Dot Technologies</b>.</p>
+</div></section>
 
-    <section>
-      <h2>What we build</h2>
-      <div class="grid">
-        <div class="card">
-          <span class="tag">Games</span>
-          <h3>Relaxing puzzle games</h3>
-          <p>Minimal, beautiful puzzle games like <strong>Luma Lines</strong>, built around light, colour and satisfying "aha" moments.</p>
-        </div>
-        <div class="card">
-          <span class="tag">Utility apps</span>
-          <h3>Everyday tools</h3>
-          <p>Practical apps for daily life, including a vehicle log that tracks fuel, mileage, oil changes and maintenance from a single photo.</p>
-        </div>
-        <div class="card">
-          <span class="tag">Local first</span>
-          <h3>Built for real users</h3>
-          <p>Support for local languages, currencies and needs, starting with Pakistan and South Asia and growing worldwide.</p>
-        </div>
-      </div>
-    </section>
+<section>
+ <h2>Our <span class="rainbow">games</span></h2>
+ <div class="games">
+  <a class="g" href="https://play.google.com/store/apps/details?id=com.ddgames.glowwithflow" target="_blank" rel="noopener"><img src="img/icon.png" alt=""><div><b>Luma Lines</b><span>Glowing color-connect puzzle</span></div></a>
+  <a class="g" href="https://play.google.com/store/apps/details?id=com.doubledot.glidemaze" target="_blank" rel="noopener"><img src="img/glide-maze.png" alt=""><div><b>Glide Maze</b><span>Tilt &amp; roll maze puzzle</span></div></a>
+  <a class="g" href="https://play.google.com/store/apps/details?id=com.doubledot.trustthefloor" target="_blank" rel="noopener"><img src="img/trust-the-floor.png" alt=""><div><b>Trust The Floor</b><span>Calm, fair platformer</span></div></a>
+  <a class="g" href="https://play.google.com/store/apps/details?id=com.doubledot.fillorspill" target="_blank" rel="noopener"><img src="img/fill-or-spill.png" alt=""><div><b>Fill or Spill</b><span>Party &amp; casual game</span></div></a>
+ </div>
+</section>
 
-    <section>
-      <h2>Our principles</h2>
-      <div class="grid">
-        <div class="card">
-          <h3>Privacy by default</h3>
-          <p>We collect only what an app needs to work. Wherever possible, your data stays on your own device.</p>
-        </div>
-        <div class="card">
-          <h3>Fair advertising</h3>
-          <p>Some of our apps are free and supported by ads. We place ads carefully so they never get in the way of what you're trying to do.</p>
-        </div>
-        <div class="card">
-          <h3>Quality over quantity</h3>
-          <p>We'd rather release fewer apps and keep improving them than publish many and abandon them.</p>
-        </div>
-      </div>
-    </section>
+<section>
+ <h2>What we <span class="rainbow">stand for</span></h2>
+ <div class="vals">
+  <div><b>🎮 Fair play</b><span>Every level can be played for free. Ads only at natural breaks, never in the middle of a game.</span></div>
+  <div><b>🔒 Privacy first</b><span>We collect as little as possible and never sell your data.</span></div>
+  <div><b>📶 Works offline</b><span>Our games run on your phone. No internet needed to play.</span></div>
+  <div><b>🌍 For everyone</b><span>Made to run well on every Android phone, in many languages.</span></div>
+ </div>
+</section>
 
-    <section id="contact">
-      <h2>Company details &amp; contact</h2>
-      <table class="details">
-        <tr><th scope="row">Legal business name</th><td>DOUBLE DOT TECHNOLOGIES</td></tr>
-        <tr><th scope="row">D-U-N-S&reg; Number</th><td>311538234</td></tr>
-        <tr><th scope="row">Founder</th><td>Rehmat Ullah Malik</td></tr>
-        <tr><th scope="row">Address</th><td>Mohalah Nazir Abad, Dab No. 1<br>Mansehra 21300<br>Pakistan</td></tr>
-        <tr><th scope="row">Email</th><td><a href="mailto:doubledotstudioz@gmail.com">doubledotstudioz@gmail.com</a></td></tr>
-        <tr><th scope="row">Website</th><td><a href="https://doubledotstudioz.github.io/">doubledotstudioz.github.io</a></td></tr>
-      </table>
-      <p style="margin-top:16px;color:var(--muted);font-size:16px;">For support, feedback or business enquiries, email us and we'll reply as soon as we can.</p>
-    </section>
+<section id="contact"><div class="card">
+ <h2>Company <span class="rainbow">details</span></h2>
+ <table>
+  <tr><th scope="row">Legal business name</th><td>DOUBLE DOT TECHNOLOGIES</td></tr>
+  <tr><th scope="row">Brand</th><td>Double Dot Studio</td></tr>
+  <tr><th scope="row">D-U-N-S&reg; Number</th><td>311538234</td></tr>
+  <tr><th scope="row">Founder</th><td>Rehmat Ullah Malik</td></tr>
+  <tr><th scope="row">Address</th><td>Mohalah Nazir Abad, Dab No. 1<br>Mansehra 21300<br>Pakistan</td></tr>
+  <tr><th scope="row">Email</th><td><a href="mailto:doubledotstudioz@gmail.com">doubledotstudioz@gmail.com</a></td></tr>
+  <tr><th scope="row">Website</th><td><a href="https://doubledotstudioz.github.io/">doubledotstudioz.github.io</a></td></tr>
+ </table>
+ <a class="btn" href="mailto:doubledotstudioz@gmail.com">✉️&nbsp; Contact us</a>
+</div></section>
 
-  </main>
+</main>
 
-  <footer>
-    <div class="wrap foot">
-      <span>&copy; <span id="year">2026</span> Double Dot Technologies. All rights reserved.</span>
-      <ul>
-        <li><a href="privacy-policy.html">Privacy Policy</a></li>
-        <li><a href="mailto:doubledotstudioz@gmail.com">Contact</a></li>
-      </ul>
-    </div>
-  </footer>
-
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
-</body>
-</html>
+<footer><div class="wrap"><div style="display:flex;align-items:center;gap:12px"><img src="img/dd-mark.png" alt="" style="height:26px">© 2026 Double Dot Studio (DOUBLE DOT TECHNOLOGIES)</div>
+<div><a href="index.html">Home</a><a href="privacy-policy.html">Privacy policy</a><a href="mailto:doubledotstudioz@gmail.com">Contact</a></div></div></footer>
+</body></html>
