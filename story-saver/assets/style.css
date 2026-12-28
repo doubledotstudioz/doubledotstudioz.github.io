@@ -14,7 +14,7 @@ p,ul,ol{margin:0 0 16px}ul,ol{padding-left:24px}li{margin-bottom:8px}
 header{border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;min-height:68px}
 .brand{display:inline-flex;align-items:center;gap:12px;color:var(--text);text-decoration:none;font-size:1.15rem;min-height:48px}
-.brand img{width:38px;height:38px}
+.brand img{width:38px;height:38px;border-radius:9px}
 .date{color:var(--muted);margin-bottom:28px}
 .short{background:var(--soft);border-radius:18px;padding:22px 24px;margin:0 0 12px}
 .short h2{margin:0 0 8px;font-size:1.15rem}.short>:last-child{margin-bottom:0}
