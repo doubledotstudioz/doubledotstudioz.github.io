@@ -48,6 +48,7 @@ nav .links{margin-left:auto;display:flex;gap:22px;font-weight:700;font-size:14.5
 .ddmenu a img{width:30px;height:30px;border-radius:8px}
 .ddmenu a .ph{width:30px;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.08);font-size:15px}
 .ddmenu a small{display:block;color:var(--mut);font-size:12px;font-weight:600}
+@media(max-height:780px){.ddmenu{top:100%;max-height:calc(100vh - 80px);overflow-y:auto}}
 .ddmenu hr{border:0;border-top:1px solid var(--line);margin:6px 4px}
 nav .links a{text-decoration:none;color:var(--mut)}nav .links a:hover{color:#fff}
 nav b,.cta{white-space:nowrap}
@@ -162,7 +163,7 @@ footer a{color:#d8d4ff;text-decoration:none;margin-left:18px}footer a:hover{colo
 <body>
 <div class="glow"></div><div class="grid"></div>
 <nav><div class="wrap"><a class="brand" href="#top"><img class="ddm" src="img/dd-mark.png" alt="Double Dot Technologies logo"><b>Double Dot <span>Technologies</span></b></a>
-<div class="links"><a href="#games">Games</a><a href="#about">About</a><div class="dd" id="ppdd"><button type="button" aria-haspopup="true" aria-expanded="false">Privacy <span class="car">▼</span></button>
+<div class="links"><a href="#games">Games</a><a href="#apps">Apps</a><a href="#about">About</a><div class="dd" id="ppdd"><button type="button" aria-haspopup="true" aria-expanded="false">Privacy <span class="car">▼</span></button>
 <div class="ddmenu" role="menu">
  <div class="ddhead">Privacy &amp; terms</div>
  <!-- ONE LINE PER GAME: add new games here -->
@@ -173,6 +174,8 @@ footer a{color:#d8d4ff;text-decoration:none;margin-left:18px}footer a:hover{colo
  <a role="menuitem" href="privacy/fill-or-spill.html"><img src="img/fill-or-spill.png" alt=""><span>Fill or Spill<small>Privacy policy</small></span></a>
  <a role="menuitem" href="privacy/letter-pop.html"><img src="img/letter-pop.png" alt=""><span>Letter Pop<small>Privacy policy</small></span></a>
  <a role="menuitem" href="terms/letter-pop.html"><img src="img/letter-pop.png" alt=""><span>Letter Pop<small>Terms of use</small></span></a>
+ <a role="menuitem" href="story-saver/privacy.html"><img src="story-saver/assets/icon.svg" alt=""><span>Story Saver<small>Privacy policy</small></span></a>
+ <a role="menuitem" href="story-saver/terms.html"><img src="story-saver/assets/icon.svg" alt=""><span>Story Saver<small>Terms of use</small></span></a>
  <hr>
  <a role="menuitem" href="#privacy"><span class="ph">🔒</span><span>Our privacy promise<small>Short summary for all games</small></span></a>
 </div></div><a href="#contact">Contact</a><a class="cta" href="https://play.google.com/store/apps/details?id=com.ddgames.glowwithflow">Play<span class="lg"> Luma Lines</span></a></div></div></nav>
@@ -204,6 +207,14 @@ footer a{color:#d8d4ff;text-decoration:none;margin-left:18px}footer a:hover{colo
  <div class="gcard reveal" style="--c:#A855F7"><img src="img/letter-pop.png" alt="Letter Pop icon"><div class="gbody"><span class="gtag">Word · Puzzle</span><h3>Letter Pop</h3><p>Four bright word games in one: a daily puzzle, endless levels, a race against the clock and secret clues.</p>
   <div class="glinks"><a href="https://play.google.com/store/apps/details?id=com.ddgames.letterpop" target="_blank" rel="noopener">▶ Google Play</a><a href="privacy/letter-pop.html">Privacy</a><a href="terms/letter-pop.html">Terms</a></div></div></div>
 </div></div></div></section>
+
+<section id="apps"><div class="wrap">
+<h2 class="reveal">Our <span class="rainbow">apps</span></h2>
+<p class="sub reveal">Handy tools for Android, made with the same care.</p>
+<div class="gcards" style="grid-template-columns:1fr">
+ <div class="gcard reveal" style="--c:#ff5c9a"><img src="story-saver/assets/icon.svg" alt="Story Saver icon"><div class="gbody"><span class="gtag">Tools · Coming soon to Google Play</span><h3>Story Download: Story Saver</h3><p>Save photos, videos and audio from public Instagram and TikTok links to your phone. No account needed. Only save what you made or have permission to keep. Independent app, not affiliated with Instagram or TikTok.</p>
+  <div class="glinks"><a href="story-saver/">About the app</a><a href="story-saver/privacy.html">Privacy</a><a href="story-saver/terms.html">Terms</a></div></div></div>
+</div></div></section>
 
 <section id="features"><div class="wrap">
 <h2 class="reveal">Packed with <span class="rainbow">glow</span></h2>
