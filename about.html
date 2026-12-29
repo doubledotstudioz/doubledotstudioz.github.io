@@ -1,11 +1,14 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>About Us – Double Dot Studio (DOUBLE DOT TECHNOLOGIES)</title>
 <meta name="description" content="Double Dot Studio is the game brand of DOUBLE DOT TECHNOLOGIES, an independent mobile game studio from Mansehra, Pakistan, making calm, glowing puzzle and casual games for Android.">
-<link rel="canonical" href="https://doubledotstudioz.github.io/about.html">
-<meta name="theme-color" content="#0b0922">
+<meta name="theme-color" content="#0B1120">
 <link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://doubledotstudioz.github.io/about.html">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -26,100 +29,57 @@
   }
 }
 </script>
-<style>
-:root{--bg:#07061a;--ink:#EDEBFF;--mut:#a29dd3;--card:rgba(255,255,255,.05);--line:rgba(255,255,255,.09)}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:hidden;line-height:1.6}
-a{color:inherit}
-.wrap{max-width:1000px;margin:0 auto;padding:0 22px}
-.glow{position:fixed;inset:-20vmax;z-index:-2;background:
- radial-gradient(40vmax 40vmax at 15% 20%,rgba(124,58,237,.35),transparent 60%),
- radial-gradient(35vmax 35vmax at 85% 15%,rgba(34,211,238,.22),transparent 60%),
- radial-gradient(40vmax 40vmax at 70% 85%,rgba(255,59,107,.22),transparent 60%);
- animation:drift 24s ease-in-out infinite alternate}
-@keyframes drift{to{transform:translate(3vmax,-2vmax) rotate(6deg)}}
-.grid{position:fixed;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;-webkit-mask:radial-gradient(ellipse at 50% 30%,#000 30%,transparent 75%)}
-nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:rgba(7,6,26,.6);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;gap:14px;height:66px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-nav .ddm{height:34px;width:auto;filter:drop-shadow(0 0 10px rgba(124,58,237,.6))}
-nav b{font-weight:900;font-size:19px;white-space:nowrap}
-nav b span{background:linear-gradient(90deg,#8b5cf6,#f04f5a);-webkit-background-clip:text;background-clip:text;color:transparent}
-nav .links{margin-left:auto;display:flex;gap:22px;font-weight:700;font-size:14.5px}
-nav .links a{text-decoration:none;color:var(--mut)}nav .links a:hover,nav .links a.on{color:#fff}
-@media(max-width:560px){nav .links a.hide{display:none}nav b{font-size:16px}nav .ddm{height:26px}}
-.rainbow{background:linear-gradient(90deg,#FF3B6B,#FB923C,#FACC15,#A3E635,#22D3EE,#A855F7,#FF3B6B);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite}
-@keyframes flow{to{background-position:200% 0}}
-.hero{padding:70px 0 30px;text-align:center}
-.hero img{width:min(200px,50%);filter:drop-shadow(0 0 30px rgba(124,58,237,.55)) drop-shadow(0 0 30px rgba(240,79,90,.35))}
-h1{font-size:clamp(40px,6.5vw,72px);line-height:1;font-weight:900;font-style:italic;text-transform:uppercase;letter-spacing:-1.5px;margin-top:20px}
-.lead{font-size:clamp(17px,2vw,20px);color:#cfcaf5;margin:20px auto 0;max-width:680px}
-section{padding:40px 0}
-h2{font-size:clamp(26px,3.6vw,38px);font-weight:900;font-style:italic;text-transform:uppercase;letter-spacing:-.5px;margin-bottom:16px}
-p{color:#cfcaf5;font-size:17px}p+p{margin-top:12px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:30px}
-.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:8px}
-.g{display:flex;gap:14px;align-items:center;padding:16px;border-radius:20px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:transform .2s}
-.g:hover{transform:translateY(-3px)}
-.g img{width:60px;height:60px;border-radius:16px;flex:none}
-.g b{display:block;font-size:17px}.g span{color:var(--mut);font-size:13.5px}
-.vals{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.vals div{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:18px;padding:18px}
-.vals b{display:block;font-size:16px;margin-bottom:4px}.vals span{color:var(--mut);font-size:14.5px}
-table{width:100%;border-collapse:collapse}
-th,td{text-align:left;padding:14px 4px;border-bottom:1px solid var(--line);vertical-align:top;font-size:16px}
-tr:last-child th,tr:last-child td{border-bottom:0}
-th{width:36%;color:var(--mut);font-weight:600}
-td a{color:#2EE6A6;text-decoration:none}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:16px;font-weight:900;text-decoration:none;font-size:16px;background:linear-gradient(180deg,#3ff0b3,#18c58d);color:#052e20;box-shadow:0 6px 0 #0e8c64,0 0 40px rgba(46,230,166,.45);margin-top:22px}
-footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 0 46px;color:var(--mut);font-size:14px}
-footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:space-between}
-footer a{color:#d8d4ff;text-decoration:none;margin-left:18px}footer a:hover{color:#fff}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}}
-</style></head>
+</head>
 <body>
-<div class="glow"></div><div class="grid"></div>
+<nav class="topnav" aria-label="Main">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><img src="img/dd-mark.png" alt="" width="61" height="28"><span>Double Dot Technologies</span></a>
+    <div class="nav-links">
+      <a href="index.html">Apps</a>
+      <a href="about.html" class="active" aria-current="page">About</a>
+      <a href="privacy/">Privacy</a>
+      <a href="terms/">Terms</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </div>
+</nav>
 
-<nav><div class="wrap"><a class="brand" href="index.html"><img class="ddm" src="img/dd-mark.png" alt="Double Dot Studio logo"><b>Double Dot <span>Studio</span></b></a>
-<div class="links"><a class="hide" href="index.html#games">Games</a><a class="on" href="about.html" aria-current="page">About</a><a href="privacy-policy.html">Privacy</a><a href="#contact">Contact</a></div></div></nav>
+<main class="policy-wrap">
+<div class="policy-sheet"><div class="policy-body">
+<div class="policy-top"><p class="policy-crumb"><a href="index.html">← Double Dot</a></p><div class="copy-bar"><button class="copy-btn" type="button" data-copy="doubledotstudioz@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>Copy email</span></button><button class="copy-btn" type="button" data-copy-url="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span>Copy link</span></button></div></div>
+<div class="policy-hero"><div class="policy-hero-icon" style="width:110px;border:0;box-shadow:none;background:none"><img src="img/dd-mark.png" alt="" width="110" height="51" style="object-fit:contain"></div><div class="policy-hero-body"><div class="policy-badges"><span class="policy-badge">Double Dot Studio</span></div><h1>About us</h1></div></div>
+<div class="policy-content">
+<p>Double Dot Studio is the game brand of <b>DOUBLE DOT TECHNOLOGIES</b>, an independent mobile game studio based in Mansehra, Pakistan. We make bright, relaxing puzzle and casual games for Android.</p>
 
-<header class="hero"><div class="wrap">
- <img src="img/dd-mark.png" alt="Double Dot Studio">
- <h1>About <span class="rainbow">us</span></h1>
- <p class="lead">Double Dot Studio is the game brand of <b>DOUBLE DOT TECHNOLOGIES</b>, an independent mobile game studio based in Mansehra, Pakistan. We make bright, relaxing puzzle and casual games for Android.</p>
-</div></header>
-
-<main class="wrap">
-
-<section><div class="card">
- <h2>Who we <span class="rainbow">are</span></h2>
+<div>
+ <h2>Who we are</h2>
  <p>DOUBLE DOT TECHNOLOGIES was founded by <b>Rehmat Ullah Malik</b>. Two dots, one idea: simple games that are easy to start, hard to put down, and fair to play.</p>
  <p>We design, build and publish our games ourselves, and release them on Google Play under the developer name <b>Double Dot Technologies</b>.</p>
-</div></section>
+</div>
 
-<section>
- <h2>Our <span class="rainbow">games</span></h2>
- <div class="games">
-  <a class="g" href="https://play.google.com/store/apps/details?id=com.ddgames.glowwithflow" target="_blank" rel="noopener"><img src="img/icon.png" alt=""><div><b>Luma Lines</b><span>Glowing color-connect puzzle</span></div></a>
-  <a class="g" href="https://play.google.com/store/apps/details?id=com.doubledot.glidemaze" target="_blank" rel="noopener"><img src="img/glide-maze.png" alt=""><div><b>Glide Maze</b><span>Tilt &amp; roll maze puzzle</span></div></a>
-  <a class="g" href="https://play.google.com/store/apps/details?id=com.doubledot.trustthefloor" target="_blank" rel="noopener"><img src="img/trust-the-floor.png" alt=""><div><b>Trust The Floor</b><span>Calm, fair platformer</span></div></a>
-  <a class="g" href="https://play.google.com/store/apps/details?id=com.doubledot.fillorspill" target="_blank" rel="noopener"><img src="img/fill-or-spill.png" alt=""><div><b>Fill or Spill</b><span>Party &amp; casual game</span></div></a>
-  <a class="g" href="https://play.google.com/store/apps/details?id=com.ddgames.letterpop" target="_blank" rel="noopener"><img src="img/letter-pop.png" alt=""><div><b>Letter Pop</b><span>Word puzzle game</span></div></a>
+
+ <h2>Our games</h2>
+ <div class="tiles two">
+  <a class="tile g" href="https://play.google.com/store/apps/details?id=com.ddgames.glowwithflow" target="_blank" rel="noopener"><img src="img/icon.png" alt=""><div><b>Luma Lines</b><span>Glowing color-connect puzzle</span></div></a>
+  <a class="tile g" href="https://play.google.com/store/apps/details?id=com.doubledot.glidemaze" target="_blank" rel="noopener"><img src="img/glide-maze.png" alt=""><div><b>Glide Maze</b><span>Tilt &amp; roll maze puzzle</span></div></a>
+  <a class="tile g" href="https://play.google.com/store/apps/details?id=com.doubledot.trustthefloor" target="_blank" rel="noopener"><img src="img/trust-the-floor.png" alt=""><div><b>Trust The Floor</b><span>Calm, fair platformer</span></div></a>
+  <a class="tile g" href="https://play.google.com/store/apps/details?id=com.doubledot.fillorspill" target="_blank" rel="noopener"><img src="img/fill-or-spill.png" alt=""><div><b>Fill or Spill</b><span>Party &amp; casual game</span></div></a>
+  <a class="tile g" href="https://play.google.com/store/apps/details?id=com.ddgames.letterpop" target="_blank" rel="noopener"><img src="img/letter-pop.png" alt=""><div><b>Letter Pop</b><span>Word puzzle game</span></div></a><a class="tile g" href="index.html#games"><img src="img/lily-lagoon.png" alt=""><div><b>Lily Lagoon</b><span>3D frog-jumping family game</span></div></a><a class="tile g" href="index.html#games"><img src="img/toot-toot-flush.png" alt=""><div><b>Toot Toot Flush</b><span>Silly casual game</span></div></a>
  </div>
-</section>
 
-<section>
- <h2>What we <span class="rainbow">stand for</span></h2>
- <div class="vals">
-  <div><b>🎮 Fair play</b><span>Every level can be played for free. Ads only at natural breaks, never in the middle of a game.</span></div>
-  <div><b>🔒 Privacy first</b><span>We collect as little as possible and never sell your data.</span></div>
-  <div><b>📶 Works offline</b><span>Our games run on your phone. No internet needed to play.</span></div>
-  <div><b>🌍 For everyone</b><span>Made to run well on every Android phone, in many languages.</span></div>
+
+
+ <h2>What we stand for</h2>
+ <div class="tiles two">
+  <div class="tile"><div class="e" aria-hidden="true">🎮</div><h3>Fair play</h3><p>Every level can be played for free. Ads only at natural breaks, never in the middle of a game.</p></div>
+  <div class="tile"><div class="e" aria-hidden="true">🔒</div><h3>Privacy first</h3><p>We collect as little as possible and never sell your data.</p></div>
+  <div class="tile"><div class="e" aria-hidden="true">📶</div><h3>Works offline</h3><p>Our games run on your phone. No internet needed to play.</p></div>
+  <div class="tile"><div class="e" aria-hidden="true">🌍</div><h3>For everyone</h3><p>Made to run well on every Android phone, in many languages.</p></div>
  </div>
-</section>
 
-<section id="contact"><div class="card">
- <h2>Company <span class="rainbow">details</span></h2>
+
+<div>
+ <h2 id="contact">Company details</h2>
  <table>
   <tr><th scope="row">Legal business name</th><td>DOUBLE DOT TECHNOLOGIES</td></tr>
   <tr><th scope="row">Brand</th><td>Double Dot Studio</td></tr>
@@ -129,11 +89,25 @@ footer a{color:#d8d4ff;text-decoration:none;margin-left:18px}footer a:hover{colo
   <tr><th scope="row">Email</th><td><a href="mailto:doubledotstudioz@gmail.com">doubledotstudioz@gmail.com</a></td></tr>
   <tr><th scope="row">Website</th><td><a href="https://doubledotstudioz.github.io/">doubledotstudioz.github.io</a></td></tr>
  </table>
- <a class="btn" href="mailto:doubledotstudioz@gmail.com">✉️&nbsp; Contact us</a>
-</div></section>
-
+ <a class="btn btn-primary" style="text-decoration:none;color:#fff" href="mailto:doubledotstudioz@gmail.com">✉️&nbsp; Contact us</a>
+</div>
+</div>
+</div></div>
 </main>
 
-<footer><div class="wrap"><div style="display:flex;align-items:center;gap:12px"><img src="img/dd-mark.png" alt="" style="height:26px">© 2026 Double Dot Studio (DOUBLE DOT TECHNOLOGIES)</div>
-<div><a href="index.html">Home</a><a href="privacy-policy.html">Privacy policy</a><a href="mailto:doubledotstudioz@gmail.com">Contact</a></div></div></footer>
-</body></html>
+<footer class="site-footer" style="text-align:left;padding:0">
+  <div class="footer-inner">
+    <div class="footer-brand"><strong>Double Dot Technologies</strong><span>© 2026 Double Dot Studio (DOUBLE DOT TECHNOLOGIES)</span></div>
+    <div class="footer-links"><a href="about.html">About</a><a href="privacy/">Privacy policies</a><a href="terms/">Terms</a><a href="mailto:doubledotstudioz@gmail.com">Contact</a></div>
+  </div>
+</footer>
+<script>
+document.addEventListener('click',function(e){
+  var b=e.target.closest('[data-copy],[data-copy-url]');if(!b)return;
+  var s=b.querySelector('span'),o=b.dataset.label||(b.dataset.label=s.textContent),t=b.dataset.copy||location.href;
+  function done(ok){s.textContent=ok?'Copied':'Copy failed';b.classList.toggle('is-copied',ok);setTimeout(function(){s.textContent=o;b.classList.remove('is-copied')},1600)}
+  if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){done(true)},function(){done(false)});else done(false);
+});
+</script>
+</body>
+</html>

@@ -1,19 +1,32 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Video Download No watermark – Terms of Use | Double Dot Technologies</title>
-<link rel="icon" href="../favicon.png"><meta name="theme-color" content="#07061a">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#07061a;color:#cfcaf5;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.7}
-main{max-width:860px;margin:0 auto;padding:46px 20px 70px}
-h1{color:#fff;font-size:clamp(28px,5vw,42px);line-height:1.15}
-.date{color:#a29dd3;font-weight:700;font-size:14px;margin:8px 0 26px}
-.card{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);border-radius:24px;padding:clamp(22px,4vw,40px)}
-h2{font-size:19px;margin:28px 0 6px;color:#fff}p{margin:6px 0;overflow-wrap:anywhere}a{color:#7dd3fc}
-</style></head><body><main>
-<a href="../index.html">← Double Dot Technologies</a>
-<h1>Video Download No watermark<br>Terms of Use</h1><div class="date">Last updated: 27 December 2026</div>
-<div class="card">
+<meta name="theme-color" content="#0B1120">
+<link rel="icon" href="../favicon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav class="topnav" aria-label="Main">
+  <div class="nav-inner">
+    <a class="brand" href="../index.html"><img src="../img/dd-mark.png" alt="" width="61" height="28"><span>Double Dot Technologies</span></a>
+    <div class="nav-links">
+      <a href="../index.html">Apps</a>
+      <a href="../about.html">About</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../terms/" class="active" aria-current="page">Terms</a>
+      <a href="../index.html#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main class="policy-wrap">
+<div class="policy-sheet"><div class="policy-body">
+<div class="policy-top"><p class="policy-crumb"><a href="../index.html">← Double Dot</a><a href="../terms/">All terms</a></p><div class="copy-bar"><button class="copy-btn" type="button" data-copy="doubledotstudioz@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>Copy email</span></button><button class="copy-btn" type="button" data-copy-url="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span>Copy link</span></button></div></div>
+<div class="policy-hero"><div class="policy-hero-icon"><img src="../img/video-download-no-watermark.png" alt="" width="74" height="74"></div><div class="policy-hero-body"><div class="policy-badges"><span class="policy-badge">Terms</span></div><h1>Video Download No watermark<br>Terms of Use</h1><p class="policy-sub">Last updated: 27 December 2026</p></div></div>
+<div class="policy-content">
 <p>These terms are between you and Double Dot Technologies, Pakistan, the maker of Video Download No watermark. By using the app you agree to them. If you don’t agree, please don’t use it.</p>
 <h2>What the app does</h2>
 <p>Video Download No watermark saves videos and sound from public links that you enter, for you to watch offline.</p>
@@ -40,4 +53,23 @@ h2{font-size:19px;margin:28px 0 6px;color:#fff}p{margin:6px 0;overflow-wrap:anyw
 <p>Double Dot Technologies</p>
 <p><a href="mailto:doubledotstudioz@gmail.com">doubledotstudioz@gmail.com</a></p>
 <p><a href="https://doubledotstudioz.github.io/">https://doubledotstudioz.github.io/</a></p>
-</div></main></body></html>
+</div>
+</div></div>
+</main>
+
+<footer class="site-footer" style="text-align:left;padding:0">
+  <div class="footer-inner">
+    <div class="footer-brand"><strong>Double Dot Technologies</strong><span>© 2026 Double Dot Technologies</span></div>
+    <div class="footer-links"><a href="../about.html">About</a><a href="../privacy/">Privacy policies</a><a href="../terms/">Terms</a><a href="mailto:doubledotstudioz@gmail.com">Contact</a></div>
+  </div>
+</footer>
+<script>
+document.addEventListener('click',function(e){
+  var b=e.target.closest('[data-copy],[data-copy-url]');if(!b)return;
+  var s=b.querySelector('span'),o=b.dataset.label||(b.dataset.label=s.textContent),t=b.dataset.copy||location.href;
+  function done(ok){s.textContent=ok?'Copied':'Copy failed';b.classList.toggle('is-copied',ok);setTimeout(function(){s.textContent=o;b.classList.remove('is-copied')},1600)}
+  if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){done(true)},function(){done(false)});else done(false);
+});
+</script>
+</body>
+</html>
