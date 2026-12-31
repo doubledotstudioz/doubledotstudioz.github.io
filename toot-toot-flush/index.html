@@ -1,38 +1,153 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Toot Toot Flush | Double Dot Studio</title>
-<meta name="description" content="Toot Toot Flush, a silly one-thumb arcade game by Double Dot Technologies.">
-<link rel="icon" href="icon.png"><meta name="theme-color" content="#0b0922">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toot Toot Flush | Double Dot Technologies</title>
+<meta name="description" content="A silly one-thumb arcade game for Android. Fart falling poops back up into the sewer across 12 worlds and 240 levels.">
+<link rel="canonical" href="https://doubledotstudioz.github.io/toot-toot-flush/">
+<link rel="icon" href="icon.png">
+<meta name="theme-color" content="#0b3a42">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Toot Toot Flush">
+<meta property="og:description" content="A silly one-thumb arcade game for Android. Fart falling poops back up into the sewer across 12 worlds and 240 levels.">
+<meta property="og:url" content="https://doubledotstudioz.github.io/toot-toot-flush/">
+<meta property="og:image" content="https://doubledotstudioz.github.io/toot-toot-flush/feature.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
 <style>
+@font-face{font-family:"Lilita One";src:url(fonts/LilitaOne-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Nunito;src:url(fonts/Nunito-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--ink:#03300f;--deep:#0b3a42;--blue:#12b7e8;--mint:#c9f8da;--gold:#ffd23b;--cream:#fff6dc;--pink:#ff4f87}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#07061a;color:#e6e2ff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.7}
-.glow{position:fixed;inset:-20vmax;z-index:-1;background:radial-gradient(40vmax 40vmax at 15% 10%,rgba(124,58,237,.28),transparent 60%),radial-gradient(35vmax 35vmax at 90% 20%,rgba(34,211,238,.16),transparent 60%)}
-nav{position:sticky;top:0;backdrop-filter:blur(14px);background:rgba(7,6,26,.7);border-bottom:1px solid rgba(255,255,255,.09);z-index:5}
-nav .w{max-width:860px;margin:0 auto;padding:0 20px;height:62px;display:flex;align-items:center;gap:12px}
-nav a{color:#e6e2ff;text-decoration:none;font-weight:800;display:flex;align-items:center;gap:10px}
-nav img{height:28px}
-nav .back{margin-left:auto;font-weight:700;color:#a29dd3;font-size:14px}nav .back:hover{color:#fff}
-nav b span{background:linear-gradient(90deg,#8b5cf6,#f04f5a);-webkit-background-clip:text;background-clip:text;color:transparent}
-main{max-width:860px;margin:0 auto;padding:46px 20px 70px}
-.head{display:flex;gap:20px;align-items:center;margin-bottom:30px}
-.head img{width:84px;height:84px;border-radius:22px;box-shadow:0 0 34px rgba(124,58,237,.5)}
-h1{font-size:clamp(28px,5vw,42px);font-weight:900;line-height:1.1}
-.date{color:#a29dd3;font-weight:700;font-size:14px;margin-top:6px}
-.card{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);border-radius:24px;padding:clamp(22px,4vw,40px)}
-.lead{font-size:17.5px;padding:16px 18px;border-radius:16px;background:rgba(46,230,166,.09);border:1px solid rgba(46,230,166,.3);margin-bottom:10px}
-h2{font-size:19px;font-weight:900;margin:28px 0 6px;color:#fff}
-p{color:#cfcaf5;margin:6px 0}
-a{color:#7dd3fc}
-footer{max-width:860px;margin:0 auto;padding:0 20px 40px;color:#a29dd3;font-size:13.5px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-footer a{color:#d8d4ff;text-decoration:none}
-.card ul{padding-left:22px;color:#cfcaf5;margin:6px 0}
-.card li{margin:4px 0}
-.lead ul{margin-bottom:0}
-</style><style>.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}.btns a{display:inline-block;padding:11px 20px;border-radius:999px;background:linear-gradient(90deg,#8b5cf6,#f04f5a);color:#fff;font-weight:800;text-decoration:none}.btns a.alt{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15)}</style></head><body><div class="glow"></div>
-<nav><div class="w"><a href="https://doubledotstudioz.github.io/"><img src="dd-mark.png" alt="Double Dot Studio"><b>Double Dot <span>Studio</span></b></a><a class="back" href="https://doubledotstudioz.github.io/#privacy">← All privacy</a></div></nav>
-<main><div class="head"><img src="icon.png" alt="Toot Toot Flush icon"><div><h1>Toot Toot Flush</h1><div class="date">An Android game by Double Dot Technologies</div></div></div>
-<div class="card"><p>Fart poops up into the sewer! Hold anywhere to move Toot and charge, let go to blast, and push every poop into a pipe before it lands. 12 silly worlds, boss poops, Endless and Daily Challenge, leaderboards, and lots of skins and hats to unlock.</p>
-<div class="btns"><a href="https://play.google.com/store/apps/details?id=com.doubledot.tootflush">Get it on Google Play</a><a class="alt" href="privacy.html">Privacy policy</a><a class="alt" href="terms.html">Terms of use</a></div>
-<h2>Support</h2><p>Questions, bugs or data requests: <a href="mailto:doubledotstudioz@gmail.com?subject=Toot%20Toot%20Flush">doubledotstudioz@gmail.com</a></p>
-<h2>Deleting your data</h2><p>The game has no accounts of its own. Your progress lives on your phone: clear the game's data or uninstall it to delete it. Leaderboard scores belong to your Google Play Games profile, and you can delete them in the Play Games app. For anything else, email us and we will help. See the <a href="privacy.html">privacy policy</a> for details.</p>
-</div></main></body></html>
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:#23423a;font:700 17px/1.55 Nunito,system-ui,sans-serif}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:"Lilita One",Nunito,sans-serif;font-weight:400;line-height:1.1;color:var(--ink)}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:22px}
+h3{font-size:22px}
+a{color:#0b6f8d}
+a:focus-visible,.shots:focus-visible{outline:4px solid var(--pink);outline-offset:3px}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+nav{background:var(--deep)}
+nav .w{min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+nav a{color:#fff;text-decoration:none;display:flex;align-items:center;gap:10px;min-height:44px}
+nav span,nav a:last-child{white-space:nowrap}
+nav img{height:26px;width:auto}
+.hero{background:var(--blue);padding:28px 0 40px}
+.feature{width:100%;height:auto;border:5px solid var(--ink);border-radius:26px}
+.intro{display:grid;grid-template-columns:112px 1fr auto;gap:22px;align-items:center;margin-top:26px}
+.intro .icon{width:112px;height:112px;border-radius:26px;border:4px solid var(--ink)}
+.intro p{color:var(--ink);font-size:18px;max-width:34em;margin-top:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 28px;border-radius:999px;background:var(--gold);color:var(--ink);border:4px solid var(--ink);box-shadow:0 5px 0 var(--ink);font:400 21px "Lilita One",Nunito,sans-serif;text-decoration:none;white-space:nowrap}
+.btn.is-soon{background:#fff;cursor:default}
+.get{text-align:center}
+.get small{display:block;margin-top:14px;font-size:14px;color:var(--ink)}
+.play{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;list-style:none}
+.play h3{margin-bottom:6px;font-size:26px}
+.look{background:var(--deep)}
+.look h2,.worlds h2{color:#fff}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 max(20px,calc((100vw - 1080px)/2));padding:0 max(20px,calc((100vw - 1080px)/2)) 16px;scrollbar-color:var(--mint) transparent}
+.shots img{flex:none;width:min(270px,70vw);height:auto;scroll-snap-align:start;border-radius:20px}
+.worlds{background:#12707c}
+.worlds ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:26px 20px}
+.worlds li img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:18px;border:3px solid var(--ink);margin-bottom:10px}
+.worlds h3{color:#fff}
+.worlds p{color:#e2fbf3;font-size:16px;line-height:1.4;margin-top:3px}
+.more{display:grid;grid-template-columns:1fr 1fr;gap:40px 56px}
+.more h3{font-size:26px;margin-bottom:8px}
+.pro{background:var(--gold)}
+.pro p,.help p{max-width:44em}
+.pro p{color:var(--ink)}
+.pro h2,.help h2{margin-bottom:10px}
+.help h2:not(:first-child){margin-top:36px}
+footer{background:var(--deep);color:#d5efe9;padding:28px 0;font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center}
+footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
+footer span{margin-right:auto}
+@media(max-width:860px){.intro{grid-template-columns:88px 1fr}.intro .icon{width:88px;height:88px;border-radius:21px}.get{grid-column:1/-1}.get .btn{width:100%}.worlds ul{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){nav a{font-size:15px;gap:8px}nav img{height:20px}section{padding:42px 0}.hero{padding:16px 0 30px}.w{padding:0 16px}.feature{border-width:3px;border-radius:16px}.intro{gap:16px;margin-top:18px}.intro p{grid-column:1/-1;font-size:17px}.play,.more{grid-template-columns:1fr;gap:24px}.worlds ul{grid-template-columns:1fr 1fr;gap:20px 14px}.worlds h3{font-size:19px}.worlds p{font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="w"><a href="../"><img src="dd-mark.png" alt=""><span>Double Dot Technologies</span></a><a href="../#games">All games</a></div></nav>
+
+<main>
+<header class="hero"><div class="w">
+  <img class="feature" src="feature.jpg" srcset="feature.jpg 1024w, feature-2x.jpg 2048w" sizes="(max-width:1120px) 94vw, 1080px" width="1024" height="500" alt="Toot the mint gas cloud blasts poops at the crowned King Poop, under the title Toot Toot Flush!">
+  <div class="intro">
+    <img class="icon" src="icon.png" alt="Toot Toot Flush app icon" width="112" height="112">
+    <div><h1>Toot Toot Flush</h1><p>Poops are falling, and only Toot can stop them. Fart them back up into the sewer before they hit the floor!</p></div>
+    <div class="get"><a class="btn store-btn is-soon" data-store="toot-toot-flush" data-name="Toot Toot Flush" role="link" aria-disabled="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg><span>Coming soon</span></a><small>Free on Android. Ages 13 and over.</small></div>
+  </div>
+</div></header>
+
+<section><div class="w">
+  <h2>One thumb is all you need</h2>
+  <ol class="play">
+    <li><h3>Hold</h3><p>Hold anywhere to slide Toot left and right while a fart charges up.</p></li>
+    <li><h3>Let go</h3><p>Release to blast. A bigger charge makes a bigger blast, and heavy poops need all of it.</p></li>
+    <li><h3>Flush</h3><p>Push every poop into an open sewer pipe. Each one that lands costs you a heart.</p></li>
+  </ol>
+</div></section>
+
+<section class="look">
+  <div class="w"><h2>See it in action</h2></div>
+  <div class="shots" tabindex="0" role="region" aria-label="Screenshots">
+      <img src="img/01-gameplay.jpg" alt="Gameplay in the Kitchen: Toot blasts poops up toward three sewer pipes" width="540" height="960" loading="lazy">
+      <img src="img/02-boss.jpg" alt="A crowned boss poop in the Park" width="540" height="960" loading="lazy">
+      <img src="img/03-tutorial.jpg" alt="The playable tutorial" width="540" height="960" loading="lazy">
+      <img src="img/04-worlds.jpg" alt="The world picker" width="540" height="960" loading="lazy">
+      <img src="img/05-wardrobe.jpg" alt="The wardrobe with skins, hats, trails and sounds" width="540" height="960" loading="lazy">
+      <img src="img/06-chest.jpg" alt="Opening a Plunger Chest" width="540" height="960" loading="lazy">
+      <img src="img/07-daily.jpg" alt="The Daily Challenge screen" width="540" height="960" loading="lazy">
+      <img src="img/08-home.jpg" alt="The home screen" width="540" height="960" loading="lazy">
+  </div>
+</section>
+
+<section class="worlds"><div class="w">
+  <h2>12 worlds, 240 levels</h2>
+  <ul>
+      <li><img src="worlds/bath.webp" alt="" loading="lazy"><h3>Bathroom</h3><p>Learn the ropes with your first poops.</p></li>
+      <li><img src="worlds/kitchen.webp" alt="" loading="lazy"><h3>Kitchen</h3><p>Small, fast poops and pesky flies.</p></li>
+      <li><img src="worlds/park.webp" alt="" loading="lazy"><h3>Park</h3><p>Wind shoves poops sideways. Pigeons drop extras.</p></li>
+      <li><img src="worlds/pool.webp" alt="" loading="lazy"><h3>Swimming Pool</h3><p>Floaty poops, water drag and bubbles.</p></li>
+      <li><img src="worlds/space.webp" alt="" loading="lazy"><h3>Space Station</h3><p>Low gravity, so small farts go far.</p></li>
+      <li><img src="worlds/sewer.webp" alt="" loading="lazy"><h3>Sewer</h3><p>King Poop is waiting in every level.</p></li>
+      <li><img src="worlds/beach.webp" alt="" loading="lazy"><h3>Beach</h3><p>Waves, crabs and poop-stealing seagulls.</p></li>
+      <li><img src="worlds/snow.webp" alt="" loading="lazy"><h3>Snowy Mountain</h3><p>Icy floors and frozen poops.</p></li>
+      <li><img src="worlds/haunted.webp" alt="" loading="lazy"><h3>Haunted House</h3><p>Lights out, with vanishing ghost poops.</p></li>
+      <li><img src="worlds/volcano.webp" alt="" loading="lazy"><h3>Volcano</h3><p>Steam vents, hot rocks and blocked sewers.</p></li>
+      <li><img src="worlds/jungle.webp" alt="" loading="lazy"><h3>Jungle Temple</h3><p>Swinging vines and monkeys that throw back.</p></li>
+      <li><img src="worlds/palace.webp" alt="" loading="lazy"><h3>Golden Palace</h3><p>The final world, ruled by Emperor Poop.</p></li>
+  </ul>
+</div></section>
+
+<section><div class="w more">
+  <div><h3>Boss poops</h3><p>They laugh at you, hide, dodge and fight back. Blast them again and again to bring them down.</p></div>
+  <div><h3>Endless and Daily Challenge</h3><p>See how long you can keep the floor clean, or take on new rules every day.</p></div>
+  <div><h3>Skins, hats and gas trails</h3><p>Climb the Toot Trail and open Plunger Chests to unlock 30+ skins, plus hats and trails.</p></div>
+  <div><h3>Upgrades and leaderboards</h3><p>Spend coins on a stronger, wider, faster fart, then climb the Google Play Games leaderboards.</p></div>
+</div></section>
+
+<section class="pro"><div class="w">
+  <h2>Toot Pro is optional</h2>
+  <p>The whole game is free to play, with ads. Toot Pro is a subscription that removes full-screen ads and adds Pro skins, fart sound packs, gas trails and a monthly Pro chest. It never makes Endless or the Daily Challenge easier, and you can cancel any time in Google Play.</p>
+</div></section>
+
+<section class="help" id="support"><div class="w">
+  <h2>Support</h2>
+  <p>Questions, bugs or data requests: <a href="mailto:doubledotstudioz@gmail.com?subject=Toot%20Toot%20Flush">doubledotstudioz@gmail.com</a></p>
+  <h2 id="delete-data">Deleting your data</h2>
+  <p>The game has no accounts of its own. Your progress lives on your phone: clear the game's data or uninstall it to delete it. Leaderboard scores belong to your Google Play Games profile, and you can delete them in the Play Games app. For anything else, email us and we will help. See the <a href="privacy.html">privacy policy</a> for details.</p>
+</div></section>
+</main>
+
+<footer><div class="w"><span>Made by Double Dot Technologies</span><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="../">More games and apps</a></div></footer>
+<script src="../store-links.js"></script>
+</body>
+</html>
