@@ -864,3 +864,16 @@ main { overflow-wrap: break-word; }
 @media (max-width: 680px) { .tiles.three, .tiles.two { grid-template-columns: 1fr; } .nav-inner { height: auto; flex-wrap: wrap; padding-block: 10px; } .nav-links { flex-wrap: wrap; } }
 @media (max-width: 480px) { .tiles { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } .ln { stroke-dashoffset: 0; } }
+
+/* The wordmark includes the studio name. Keep the text accessible. */
+.topnav .brand img[src$="img/dd-mark.png"] {
+  width: 210px; height: 62px; object-fit: cover; object-position: 44% 76%;
+}
+.topnav .brand img[src$="img/dd-mark.png"] + span {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}
+.dd-logo { height: auto; border-radius: 8px; }
+@media (max-width:680px) {
+  .topnav .brand img[src$="img/dd-mark.png"] { width: 177px; height: 52px; }
+}
