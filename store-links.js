@@ -9,6 +9,7 @@ window.STORE_LINKS = {
   "letter-pop": "https://play.google.com/store/apps/details?id=com.ddgames.letterpop",
   "lily-lagoon": "",
   "toot-toot-flush": "",
+  "find-the-difference-game": "",
   "vidzippy": "https://play.google.com/store/apps/details?id=com.doubledot.vidzippy",
   "story-saver": "https://play.google.com/store/apps/details?id=com.doubledot.storysaver",
   "status-save-plus": "https://play.google.com/store/apps/details?id=com.statussaveplus.app",
