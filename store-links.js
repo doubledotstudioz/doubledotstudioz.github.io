@@ -15,6 +15,7 @@ window.STORE_LINKS = {
   "status-save-plus": "https://play.google.com/store/apps/details?id=com.statussaveplus.app",
   "pinitdown": "https://play.google.com/store/apps/details?id=com.doubledot.pinitdown",
   "alarm-fart": "https://play.google.com/store/apps/details?id=com.alarmfart.clock",
+  "gangway": "",
   "kleen": "",
   "blaztrip": "",
   "who-use-my-wifi": "",
